@@ -1,4 +1,4 @@
-# Pithoragarh Backpackers \u2014 Clone
+#  \u2014 Clone
 
 A from-scratch recreation of pithoragarhbackpackers.com, built with **React + Vite (JSX)** and **plain CSS**. All copy, gallery placeholders and blog posts are original content written for this clone \u2014 no text or images were copied from the source site, only its structure and functionality were reproduced.
 
@@ -40,9 +40,9 @@ npm run preview
 
 Everything content-related lives in `src/data/`:
 
-- `treks.js` \u2014 every trek/tour, its stats, description and highlights
-- `blog.js` \u2014 blog posts
-- `site.js` \u2014 services, "why choose us", core values, team bios, gallery captions
+- `treks.js`every trek/tour, its stats, description and highlights
+- `blog.js`  blog posts
+- `site.js` services, "why choose us", core values, team bios, gallery captions
 
 Update these files and the whole site (cards, filters, detail pages, footer links) updates automatically.
 
